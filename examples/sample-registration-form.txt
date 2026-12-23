@@ -1,0 +1,5 @@
+Event registration form
+Name: Joana Costa
+Date: 2026-07-15
+Reference: REG-00451
+Session: Introduction to Python
